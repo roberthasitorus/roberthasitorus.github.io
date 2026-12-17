@@ -1,11 +1,12 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Robertha Sitorus</title>
-<meta name="description" content="Robertha Sitorus — Mathematics student at Purdue University interested in actuarial science, applied statistics, and quantitative finance.">
+<meta name="description" content="Robertha Sitorus — Actuarial Science, Applied Statistics and Computer Science at Purdue University.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +48,10 @@ a {
 
 a:hover {
   color: #a45e74;
+}
+
+strong {
+  font-weight: 600;
 }
 
 .container {
@@ -126,7 +131,7 @@ h1 span {
 
 .portrait {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
   background: #e9e6dc;
   overflow: hidden;
   border-radius: 3px;
@@ -134,16 +139,13 @@ h1 span {
   place-items: center;
 }
 
-.portrait span {
-  color: var(--muted);
-  font-size: 12px;
-}
-
 .portrait img {
   position: absolute;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  filter: grayscale(100%);
 }
 
 section {
@@ -198,8 +200,18 @@ h3 {
   border-radius: 3px;
 }
 
+.project-visual {
+  margin: 0;
+}
+
+.project-visual figcaption {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
 .category {
-  color: #a66d7f;
+  color: #9b6375;
   font-size: 10px;
   margin-bottom: 8px;
 }
@@ -213,16 +225,6 @@ h3 {
   display: inline-block;
   font-size: 12px;
   margin-top: 8px;
-}
-
-.award {
-  border-left: 2px solid var(--pink);
-  padding: 16px 22px;
-}
-
-.award strong {
-  font-size: 20px;
-  letter-spacing: -0.5px;
 }
 
 .experience {
@@ -242,6 +244,46 @@ h3 {
 
 .role {
   font-weight: 600;
+}
+
+.organization-link {
+  font-size: 12px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.brand-logos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 14px;
+  flex-wrap: wrap;
+}
+
+.brand-logo {
+  width: 62px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.brand-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-fallback {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.brand-separator {
+  color: var(--muted);
+  font-size: 12px;
 }
 
 footer {
@@ -319,9 +361,13 @@ footer {
     <h1>Hi, I'm Robertha<span>!</span></h1>
 
     <p>
-      I'm a mathematics student at Purdue University
-      with interests in actuarial science, applied
-      statistics, and computer science.
+      I'm a mathematics student at
+      <a href="https://www.purdue.edu/"
+         target="_blank" rel="noopener">
+        Purdue University</a>,
+      studying <strong>actuarial science and applied
+      statistics</strong>, with a minor in
+      computer science.
     </p>
 
     <p>
@@ -344,13 +390,9 @@ footer {
   </div>
 
   <div class="portrait">
-  <span>Photo coming soon</span>
-  <img src="portrait.jpg"
-       alt="Robertha Sitorus"
-       style="filter: grayscale(100%);"
-       onerror="this.style.display='none'">
-</div>
-  
+    <img src="portrait.jpg?v=2"
+         alt="Robertha Sitorus at Purdue University's Neil Armstrong statue">
+  </div>
 </div>
 
 <section id="about">
@@ -376,16 +418,19 @@ footer {
 
   <article class="project">
     <div>
-      <div class="category">Quantitative finance · 2026</div>
+      <div class="category">
+        Quantitative finance · 2026
+      </div>
 
       <h3>Monte Carlo Financial Risk Simulator</h3>
 
       <p>
-        A Python-based simulation of 10,000 stock price
-        trajectories using Geometric Brownian Motion.
-        The model estimates Value at Risk, Expected
-        Shortfall, and probability of loss across
-        different volatility scenarios.
+        A Python-based simulation of
+        <strong>10,000 stock price trajectories</strong>
+        using Geometric Brownian Motion. The model
+        estimates Value at Risk, Expected Shortfall,
+        and probability of loss across different
+        volatility scenarios.
       </p>
 
       <p class="tags">
@@ -399,73 +444,181 @@ footer {
       </a>
     </div>
 
-    <img
-      src="https://raw.githubusercontent.com/roberthasitorus/monte-carlo-financial-risk/main/volatility_sensitivity.png"
-      alt="Monte Carlo volatility sensitivity analysis"
-      loading="lazy">
+    <figure class="project-visual">
+      <img
+        src="https://raw.githubusercontent.com/roberthasitorus/monte-carlo-financial-risk/main/volatility_sensitivity.png"
+        alt="Monte Carlo volatility sensitivity analysis"
+        loading="lazy">
+      <figcaption>
+        Sensitivity analysis across five volatility scenarios.
+      </figcaption>
+    </figure>
   </article>
 
-<article class="project">
-  <div>
-    <div class="category">
-      Entrepreneurship · 2026
+  <article class="project">
+    <div>
+      <div class="category">
+        Entrepreneurship · 2026
+      </div>
+
+      <h3>GrainGuard</h3>
+
+      <p>
+        An interdisciplinary team project awarded
+        <strong>first place and $2,500</strong>
+        in an entrepreneurship competition.
+      </p>
+
+      <p class="tags">
+        Entrepreneurship · Strategy · Problem solving
+      </p>
+
+      <a class="project-link"
+         href="https://www.linkedin.com/posts/roberthas_entrepreneurship-purdueuniversity-ugcPost-7524672765505822720-hZsn/"
+         target="_blank" rel="noopener">
+        View project ↗
+      </a>
     </div>
 
-    <h3>GrainGuard</h3>
+    <figure class="project-visual">
+      <img src="grainguard.webp?v=2"
+           alt="GrainGuard entrepreneurship competition winners"
+           loading="lazy"
+           onerror="if(!this.dataset.retry){this.dataset.retry='1';this.src='https://raw.githubusercontent.com/roberthasitorus/roberthasitorus.github.io/main/grainguard.webp';}else{this.onerror=null;this.style.display='none';}">
+      <figcaption>
+        First-place award · $2,500 team prize
+      </figcaption>
+    </figure>
+  </article>
+</section>
 
-    <p>
-      An interdisciplinary team project awarded
-      first place and $2,500 in an entrepreneurship
-      competition.
-    </p>
-
-    <p class="tags">
-      Entrepreneurship · Strategy · Problem solving
-    </p>
-
-    <a class="project-link"
-       href="https://www.linkedin.com/posts/roberthas_entrepreneurship-purdueuniversity-ugcPost-7524672765505822720-hZsn/"
-       target="_blank" rel="noopener">
-      View project ↗
-    </a>
-  </div>
-
-  <img src="grainguard.webp"
-       alt="GrainGuard first-place entrepreneurship competition award"
-       loading="lazy">
-</article>
-  
 <section id="experience">
   <h2>Experience</h2>
 
   <article class="experience">
     <div>
-      <h3>Fincept</h3>
-      <span class="tags">Purdue FINCEPT</span>
+      <h3>
+        <a href="https://www.instagram.com/fincept.purdue/"
+           target="_blank" rel="noopener">
+          Fincept</a>
+      </h3>
+
+      <div class="tags">Purdue FinTech</div>
+      <div class="tags">December 2026 – Present</div>
     </div>
 
     <div>
-      <div class="role">Director of Industry Relations</div>
+      <div class="role">
+        Director of Industry Relations
+      </div>
+
       <p>
         Supporting project teams and developing
         corporate partnerships through company outreach
         and industry project opportunities.
       </p>
+
+      <a class="organization-link"
+         href="https://www.instagram.com/fincept.purdue/"
+         target="_blank" rel="noopener">
+        Instagram ↗
+      </a>
     </div>
   </article>
 
   <article class="experience">
     <div>
-      <h3>Purdue Women in Consulting</h3>
-      <span class="tags">Purdue University</span>
+      <div class="brand-logos">
+
+        <div class="brand-logo">
+          <img src="extern-logo.png"
+               alt="Extern"
+               onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+          <span class="brand-fallback" hidden>
+            extern
+          </span>
+        </div>
+
+        <span class="brand-separator">×</span>
+
+        <div class="brand-logo">
+          <img src="amazon-logo.png"
+               alt="Amazon"
+               onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+          <span class="brand-fallback" hidden>
+            amazon
+          </span>
+        </div>
+
+      </div>
+
+      <h3>
+        <a href="https://www.extern.com/"
+           target="_blank" rel="noopener">
+          Extern × Amazon</a>
+      </h3>
+
+      <div class="tags">Remote</div>
+      <div class="tags">December 2026 – Present</div>
     </div>
 
     <div>
-      <div class="role">Corporate Partnerships Committee</div>
+      <div class="role">
+        Operational Strategy &amp; People Analytics Extern
+      </div>
+
       <p>
-        Supporting corporate engagement and
-        professional development opportunities.
+        Exploring workforce analytics and operational
+        strategy through employee sentiment analysis,
+        attrition research, and turnover cost estimation.
       </p>
+
+      <p>
+        Developing data-informed recommendations
+        for employee retention and organizational
+        effectiveness.
+      </p>
+
+      <p class="tags">
+        People analytics · Business strategy · Data analysis
+      </p>
+
+      <a class="organization-link"
+         href="https://www.extern.com/"
+         target="_blank" rel="noopener">
+        Extern ↗
+      </a>
+    </div>
+  </article>
+
+  <article class="experience">
+    <div>
+      <h3>
+        <a href="https://www.instagram.com/p/DgxpRwIm6ig/?img_index=1"
+           target="_blank" rel="noopener">
+          Women in Consulting</a>
+      </h3>
+
+      <div class="tags">Purdue University</div>
+      <div class="tags">September 2026 – Present</div>
+    </div>
+
+    <div>
+      <div class="role">
+        Corporate Partnerships Committee
+      </div>
+
+      <p>
+        Supporting corporate engagement, industry
+        relationships, and professional development
+        opportunities for women in consulting.
+      </p>
+
+      <a class="organization-link"
+         href="https://www.instagram.com/p/DgxpRwIm6ig/?img_index=1"
+         target="_blank" rel="noopener">
+        Instagram ↗
+      </a>
     </div>
   </article>
 </section>
@@ -475,25 +628,46 @@ footer {
 
   <article class="experience">
     <div>
-      <h3>Purdue University</h3>
-      <span class="tags">West Lafayette, Indiana</span>
+      <h3>
+        <a href="https://www.purdue.edu/"
+           target="_blank" rel="noopener">
+          Purdue University</a>
+      </h3>
+
+      <div class="tags">
+        West Lafayette, Indiana
+      </div>
     </div>
 
     <div>
-      <div class="role">Mathematics</div>
+      <div class="role">
+        B.S. Mathematics – Actuarial Science &amp; Applied Statistics
+      </div>
+
+      <p>Minor: Computer Science</p>
       <p class="tags">2026 – Present</p>
     </div>
   </article>
 
   <article class="experience">
     <div>
-      <h3>Whatcom Community College</h3>
-      <span class="tags">Bellingham, Washington</span>
+      <h3>
+        <a href="https://www.whatcom.edu/"
+           target="_blank" rel="noopener">
+          Whatcom Community College</a>
+      </h3>
+
+      <div class="tags">
+        Bellingham, Washington
+      </div>
     </div>
 
     <div>
-      <div class="role">Associate in Science – Chemistry</div>
-      <p>Honors · Phi Theta Kappa · Student Leadership</p>
+      <div class="role">
+        Associate in Science – Chemistry
+      </div>
+
+      <p>Honors Program · Phi Theta Kappa</p>
     </div>
   </article>
 </section>
@@ -502,7 +676,9 @@ footer {
 
 <footer>
   <span>© 2026 Robertha Sitorus</span>
-  <a href="https://www.linkedin.com/in/roberthas/">
+
+  <a href="https://www.linkedin.com/in/roberthas/"
+     target="_blank" rel="noopener">
     Get in touch ↗
   </a>
 </footer>
