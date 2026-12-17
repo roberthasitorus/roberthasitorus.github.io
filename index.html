@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robertha Sitorus</title>
+<meta name="description" content="Robertha Sitorus — Mathematics student at Purdue University interested in actuarial science, applied statistics, and quantitative finance.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --background: #f8f5ed;
+  --green: #254638;
+  --pink: #d9a5b1;
+  --muted: #68786a;
+  --line: #dedfd4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--green);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #a45e74;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 32px 0;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #b97d90;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding: 65px 0 70px;
+}
+
+.location {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.2;
+  letter-spacing: -2px;
+  font-weight: 600;
+  margin: 0 0 22px;
+}
+
+h1 span {
+  color: #b97d90;
+}
+
+.hero p {
+  max-width: 440px;
+  margin: 0 0 16px;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  font-size: 12px;
+}
+
+.portrait {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: #e9e6dc;
+  overflow: hidden;
+  border-radius: 3px;
+  display: grid;
+  place-items: center;
+}
+
+.portrait span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.portrait img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+section {
+  padding: 38px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+
+h2 {
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  margin: 0 0 22px;
+}
+
+h3 {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+
+.about-text {
+  max-width: 650px;
+}
+
+.about-text p {
+  margin: 0 0 14px;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 25px 0;
+}
+
+.project + .project {
+  border-top: 1px solid var(--line);
+}
+
+.project p {
+  margin: 8px 0;
+}
+
+.project img {
+  width: 100%;
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.category {
+  color: #a66d7f;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+.tags {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.project-link {
+  display: inline-block;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.award {
+  border-left: 2px solid var(--pink);
+  padding: 16px 22px;
+}
+
+.award strong {
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+
+.experience {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 28px;
+  padding: 22px 0;
+}
+
+.experience + .experience {
+  border-top: 1px solid var(--line);
+}
+
+.experience p {
+  margin: 5px 0;
+}
+
+.role {
+  font-weight: 600;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 26px 0 45px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+::selection {
+  background: var(--pink);
+  color: var(--green);
+}
+
+@media (max-width: 650px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  nav {
+    padding: 24px 0;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 35px 0 45px;
+    gap: 28px;
+  }
+
+  .portrait {
+    max-width: 280px;
+  }
+
+  .project, .experience {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  section {
+    padding: 30px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<nav>
+  <a class="logo" href="#">rs<span>.</span></a>
+
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+  </div>
+</nav>
+
+<main>
+
+<div class="hero">
+  <div>
+    <div class="location">
+      West Lafayette, Indiana
+    </div>
+
+    <h1>Hi, I'm Robertha<span>!</span></h1>
+
+    <p>
+      I'm a mathematics student at Purdue University
+      with interests in actuarial science, applied
+      statistics, and computer science.
+    </p>
+
+    <p>
+      I'm particularly interested in quantitative finance,
+      risk modeling, and the application of mathematics
+      to real-world problems.
+    </p>
+
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/roberthas/"
+         target="_blank" rel="noopener">
+        LinkedIn ↗
+      </a>
+
+      <a href="https://github.com/roberthasitorus"
+         target="_blank" rel="noopener">
+        GitHub ↗
+      </a>
+    </div>
+  </div>
+
+  <div class="portrait">
+    <span>Photo coming soon</span>
+    <img src="portrait.jpg"
+         alt="Robertha Sitorus"
+         onerror="this.style.display='none'">
+  </div>
+</div>
+
+<section id="about">
+  <h2>About me</h2>
+
+  <div class="about-text">
+    <p>
+      My interests span actuarial science, quantitative
+      finance, computational modeling, and entrepreneurship.
+      I enjoy exploring how ideas from different disciplines
+      can come together to solve meaningful problems.
+    </p>
+
+    <p>
+      This website is a growing collection of my work,
+      interests, and things I'm learning along the way.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Selected projects</h2>
+
+  <article class="project">
+    <div>
+      <div class="category">Quantitative finance · 2026</div>
+
+      <h3>Monte Carlo Financial Risk Simulator</h3>
+
+      <p>
+        A Python-based simulation of 10,000 stock price
+        trajectories using Geometric Brownian Motion.
+        The model estimates Value at Risk, Expected
+        Shortfall, and probability of loss across
+        different volatility scenarios.
+      </p>
+
+      <p class="tags">
+        Python · NumPy · Pandas · Matplotlib
+      </p>
+
+      <a class="project-link"
+         href="https://github.com/roberthasitorus/monte-carlo-financial-risk"
+         target="_blank" rel="noopener">
+        View project ↗
+      </a>
+    </div>
+
+    <img
+      src="https://raw.githubusercontent.com/roberthasitorus/monte-carlo-financial-risk/main/volatility_sensitivity.png"
+      alt="Monte Carlo volatility sensitivity analysis"
+      loading="lazy">
+  </article>
+
+  <article class="project">
+    <div>
+      <div class="category">Entrepreneurship · 2026</div>
+
+      <h3>GrainGuard</h3>
+
+      <p>
+        An interdisciplinary team project recognized
+        with first place in a case competition.
+      </p>
+
+      <p class="tags">
+        Entrepreneurship · Strategy · Problem solving
+      </p>
+    </div>
+
+    <div class="award">
+      <strong>1st place</strong>
+      <p class="tags">December 2026</p>
+    </div>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <article class="experience">
+    <div>
+      <h3>Fincept</h3>
+      <span class="tags">Purdue FinTech</span>
+    </div>
+
+    <div>
+      <div class="role">Director of Industry Relations</div>
+      <p>
+        Supporting project teams and developing
+        corporate partnerships through company outreach
+        and industry project opportunities.
+      </p>
+    </div>
+  </article>
+
+  <article class="experience">
+    <div>
+      <h3>Women in Consulting</h3>
+      <span class="tags">Purdue University</span>
+    </div>
+
+    <div>
+      <div class="role">Corporate Partnerships Committee</div>
+      <p>
+        Supporting corporate engagement and
+        professional development opportunities.
+      </p>
+    </div>
+  </article>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <article class="experience">
+    <div>
+      <h3>Purdue University</h3>
+      <span class="tags">West Lafayette, Indiana</span>
+    </div>
+
+    <div>
+      <div class="role">Mathematics</div>
+      <p class="tags">2026 – Present</p>
+    </div>
+  </article>
+
+  <article class="experience">
+    <div>
+      <h3>Whatcom Community College</h3>
+      <span class="tags">Bellingham, Washington</span>
+    </div>
+
+    <div>
+      <div class="role">Associate in Science – Chemistry</div>
+      <p>Honors Program · Phi Theta Kappa</p>
+    </div>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  <span>© 2026 Robertha Sitorus</span>
+  <a href="https://www.linkedin.com/in/roberthas/">
+    Get in touch ↗
+  </a>
+</footer>
+
+</div>
+</body>
+</html>
